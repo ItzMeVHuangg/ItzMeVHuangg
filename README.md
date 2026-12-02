@@ -146,16 +146,17 @@ Each project below is tested against a public benchmark or its own test suite.
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/85CED1/ItzMeVHuangg" width="90%" alt="Contribution chart" />
+  <img src="assets/contributions.svg" width="100%" alt="Contribution chart" />
 </p>
 
 ## <img src="assets/icons/contact.svg" width="24" height="24" /> Inference Endpoint
 
 <p align="center">
   <a href="https://github.com/ItzMeVHuangg"><img src="https://img.shields.io/badge/GitHub-ItzMeVHuangg-85CED1?style=flat-square&logo=github&logoColor=85CED1&labelColor=0B1A1C" /></a>
-  <!-- Fill these in, then remove the comment markers:
+  <a href="https://www.linkedin.com/in/itzmehuangg1709/"><img src="https://img.shields.io/badge/LinkedIn-connect-85CED1?style=flat-square&logo=linkedin&logoColor=85CED1&labelColor=0B1A1C" /></a>
+  <a href="https://huggingface.co/ItzMeHuangg"><img src="https://img.shields.io/badge/Hugging_Face-ItzMeHuangg-85CED1?style=flat-square&logo=huggingface&logoColor=85CED1&labelColor=0B1A1C" /></a>
+  <!-- To add email, fill this in and remove the comment markers:
   <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-say_hi-85CED1?style=flat-square&logo=gmail&logoColor=85CED1&labelColor=0B1A1C" /></a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-connect-85CED1?style=flat-square&logo=linkedin&logoColor=85CED1&labelColor=0B1A1C" /></a>
   -->
 </p>
 
