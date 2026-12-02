@@ -10,7 +10,7 @@
 
 <br>
 
-## 🧾 Model Details
+## <img src="assets/icons/model.svg" width="24" height="24" /> Model Details
 
 <table>
 <tr><td><b>Name</b></td><td>Vũ Việt Hoàng · <code>ItzMeVHuangg</code></td></tr>
@@ -22,22 +22,25 @@
 <tr><td><b>Design principle</b></td><td><i>Grounded or silent.</i> If the evidence isn't there, the model shouldn't pretend it is.</td></tr>
 </table>
 
-## 🎯 Intended Use
+## <img src="assets/icons/use.svg" width="24" height="24" /> Intended Use
 
-- ✅ **Agents that act safely:** tool-call policies, human-in-the-loop confirmation, audit trails
-- ✅ **RAG you can measure:** public benchmarks and retrieval metrics, not cherry-picked demos
-- ✅ **Evaluation:** hallucination detection, benchmark design, regression gates
-- ✅ **Vision research:** continuous sign language translation, medical imaging
-- 🏥 **Now applying it to:** medical AI, including real-time speech translation and clinical documentation
-- ❌ **Out of scope:** shipping an AI demo nobody has evaluated
+**In scope**
+- **Agents that act safely:** tool-call policies, human-in-the-loop confirmation, audit trails
+- **RAG you can measure:** public benchmarks and retrieval metrics, not cherry-picked demos
+- **Evaluation:** hallucination detection, benchmark design, regression gates
+- **Vision research:** continuous sign language translation, medical imaging
+- **Now applying it to:** medical AI, including real-time speech translation and clinical documentation
 
-## 🏋️ Training Data
+**Out of scope**
+- Shipping an AI demo nobody has evaluated
+
+## <img src="assets/icons/data.svg" width="24" height="24" /> Training Data
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**🏫 University of Information Technology, VNU-HCM**<br>
+**University of Information Technology, VNU-HCM**<br>
 <sub>B.Sc. Computer Science</sub>
 
 - Thesis: *Continuous Sign Language Recognition and Translation from Video to Text using Deep Learning*
@@ -46,7 +49,7 @@
 </td>
 <td width="50%" valign="top">
 
-**🚀 VinUni AICB Talent Program, Cohort 4**<br>
+**VinUni AICB Talent Program, Cohort 4**<br>
 <sub>AI Engineer track</sub>
 
 An intensive, lab-based program on building **production LLM systems** end to end, from foundations to deployment.
@@ -56,38 +59,38 @@ An intensive, lab-based program on building **production LLM systems** end to en
 </table>
 
 <details>
-<summary><b>🧩 What the AICB fine-tuning covered</b></summary>
+<summary><b>What the AICB fine-tuning covered</b></summary>
 <br>
 
 | Area | Practiced |
 |---|---|
-| 🧠 LLM foundations | LLM APIs, prompt engineering, structured outputs |
-| 📚 RAG | Ingestion pipelines, vector indexing (ChromaDB), data-quality gates (Great Expectations), production RAG |
-| 🤖 Agents | Multi-agent systems, MCP &amp; A2A protocols, deep agents, agent competitions |
-| 🛡️ Responsible AI | Guardrails, human-in-the-loop, red-team / blue-team exercises |
-| 📏 Evaluation | Evaluation pipelines, regression gates, benchmark design |
-| 📈 LLMOps | Structured logging, tracing, dashboards, SLOs, incident investigation |
-| ☁️ Deployment | Cloud services, containerized deployment |
-| 🎯 Model adaptation | LoRA fine-tuning, DPO / ORPO preference alignment |
-| 💡 AI product | Hackathon: spec → prototype → demo |
+| LLM foundations | LLM APIs, prompt engineering, structured outputs |
+| RAG | Ingestion pipelines, vector indexing (ChromaDB), data-quality gates (Great Expectations), production RAG |
+| Agents | Multi-agent systems, MCP &amp; A2A protocols, deep agents, agent competitions |
+| Responsible AI | Guardrails, human-in-the-loop, red-team / blue-team exercises |
+| Evaluation | Evaluation pipelines, regression gates, benchmark design |
+| LLMOps | Structured logging, tracing, dashboards, SLOs, incident investigation |
+| Deployment | Cloud services, containerized deployment |
+| Model adaptation | LoRA fine-tuning, DPO / ORPO preference alignment |
+| AI product | Hackathon: spec → prototype → demo |
 
 </details>
 
-## 📏 Evaluation Results
+## <img src="assets/icons/eval.svg" width="24" height="24" /> Evaluation Results
 
 Each project below is tested against a public benchmark or its own test suite.
 
 | Project | Task | Benchmark | Result |
 |---|---|---|---|
-| 🤟 [**Multi-Stream Sign Language Translation**](https://github.com/ItzMeVHuangg/multistream-sign-language-translation) · *thesis* | Video → gloss → text | PHOENIX-2014T | **WER 26.99** (test). Weighted ROVER over 3 CTC streams, then mBART-50 |
-| 🛡️ [**AgentGate**](https://github.com/ItzMeVHuangg/PP--AgentGate-Policy-Enforced-Security-Gateway-for-MCP-Agents) | MCP tool-call security | InjecAgent | Allow / confirm / block gateway with a tamper-evident audit log. **31 tests, 89.8% coverage** |
-| 🔎 [**RAGGuard**](https://github.com/ItzMeVHuangg/PP--RAGGuard-Explainable-Multi-Hop-Retrieval-Augmented-Generation) | Multi-hop question answering | HotpotQA | BM25 + vector retrieval with rank fusion, plus a LangGraph second hop |
-| 🏛️ [**Local Agent Council**](https://github.com/ItzMeVHuangg/PP--Local-Agent-Council--Resource-Aware-Multi-Agent-Deliberation-with-Local-LLMs) | Multi-agent deliberation | 4 GB VRAM laptop | 5 agent roles on 2 local models (Gemma 3 + Qwen 2.5). **16 tests** |
-| 🧪 [**Hallucination Detection**](https://github.com/ItzMeVHuangg/PP--Hallucination-Detection-in-LLMs-using-Dependency-Graph-Matching) | Summary faithfulness | XSum | Training-free: dependency-graph matching + DeBERTa-v3 NLI |
-| 🫁 [**Dual-Stream PAFM**](https://github.com/ItzMeVHuangg/CS406---Dual-Stream-Parallel-Attention-for-Pneumonia-Detection) | Pneumonia detection | RSNA chest X-ray | Parallel attention fusion, compared with Faster R-CNN, RetinaNet and an anchor-free detector |
+| [**Multi-Stream Sign Language Translation**](https://github.com/ItzMeVHuangg/multistream-sign-language-translation) · *thesis* | Video → gloss → text | PHOENIX-2014T | **WER 26.99** (test). Weighted ROVER over 3 CTC streams, then mBART-50 |
+| [**AgentGate**](https://github.com/ItzMeVHuangg/PP--AgentGate-Policy-Enforced-Security-Gateway-for-MCP-Agents) | MCP tool-call security | InjecAgent | Allow / confirm / block gateway with a tamper-evident audit log. **31 tests, 89.8% coverage** |
+| [**RAGGuard**](https://github.com/ItzMeVHuangg/PP--RAGGuard-Explainable-Multi-Hop-Retrieval-Augmented-Generation) | Multi-hop question answering | HotpotQA | BM25 + vector retrieval with rank fusion, plus a LangGraph second hop |
+| [**Local Agent Council**](https://github.com/ItzMeVHuangg/PP--Local-Agent-Council--Resource-Aware-Multi-Agent-Deliberation-with-Local-LLMs) | Multi-agent deliberation | 4 GB VRAM laptop | 5 agent roles on 2 local models (Gemma 3 + Qwen 2.5). **16 tests** |
+| [**Hallucination Detection**](https://github.com/ItzMeVHuangg/PP--Hallucination-Detection-in-LLMs-using-Dependency-Graph-Matching) | Summary faithfulness | XSum | Training-free: dependency-graph matching + DeBERTa-v3 NLI |
+| [**Dual-Stream PAFM**](https://github.com/ItzMeVHuangg/CS406---Dual-Stream-Parallel-Attention-for-Pneumonia-Detection) | Pneumonia detection | RSNA chest X-ray | Parallel attention fusion, compared with Faster R-CNN, RetinaNet and an anchor-free detector |
 
 <details>
-<summary><b>🧪 More experiments</b></summary>
+<summary><b>More experiments</b></summary>
 <br>
 
 | Project | What it does | Stack |
@@ -101,7 +104,7 @@ Each project below is tested against a public benchmark or its own test suite.
 
 </details>
 
-## 🧰 Toolchain
+## <img src="assets/icons/tools.svg" width="24" height="24" /> Toolchain
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,cpp,ts,js,pytorch,sklearn,fastapi,react,vite,threejs,laravel,php,postgres,mysql,supabase,docker,vercel,githubactions,git,linux,bash&theme=dark&perline=11" />
@@ -125,13 +128,13 @@ Each project below is tested against a public benchmark or its own test suite.
   <img src="https://img.shields.io/badge/Slurm_HPC-0B1A1C?style=flat-square&logo=linux&logoColor=85CED1" />
 </p>
 
-## ⚠️ Known Limitations
+## <img src="assets/icons/limits.svg" width="24" height="24" /> Known Limitations
 
 - Still training on: speech AI, large-scale fine-tuning, distributed training
 - May over-engineer evaluation pipelines (working as intended)
-- Performance degrades before deadlines without coffee ☕
+- Performance degrades before deadlines without coffee
 
-## 📈 Telemetry
+## <img src="assets/icons/telemetry.svg" width="24" height="24" /> Telemetry
 
 <p align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=ItzMeVHuangg&show_icons=true&hide_border=true&bg_color=0B1A1C&title_color=85CED1&icon_color=F49E87&text_color=C9ECEE" />
@@ -146,7 +149,7 @@ Each project below is tested against a public benchmark or its own test suite.
   <img src="https://ghchart.rshah.org/85CED1/ItzMeVHuangg" width="90%" alt="Contribution chart" />
 </p>
 
-## 📬 Inference Endpoint
+## <img src="assets/icons/contact.svg" width="24" height="24" /> Inference Endpoint
 
 <p align="center">
   <a href="https://github.com/ItzMeVHuangg"><img src="https://img.shields.io/badge/GitHub-ItzMeVHuangg-85CED1?style=flat-square&logo=github&logoColor=85CED1&labelColor=0B1A1C" /></a>
